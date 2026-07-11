@@ -7,7 +7,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'swe': {
             title: 'Software Engineer',
             profile: 'Final-year Information Technology student at UEH (GPA 3.68/4.0) with hands-on experience building full-stack web and mobile applications across Java, Node.js, and Python ecosystems. Comfortable across the stack – from relational/NoSQL database design to authentication, API integration, and deployment. Seeking an entry-level Software Engineer role to apply strong fundamentals in system design, clean architecture, and database management.',
-            cvFile: 'HuynhKimNguyen_SoftwareEngineer.pdf',
+            cvFile: 'https://drive.google.com/file/d/1FbxC3s_CSlEVC87PFvgrOm0CCdP-CT_V/view?usp=drive_link',
             cvLabel: 'Download Software Engineer CV',
             gpa: '3.68 / 4.0',
             focus: ['Full-stack Web & Mobile', 'Clean Architecture', 'API Integration & DB Design'],
@@ -75,7 +75,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'ba': {
             title: 'Business Analyst Intern',
             profile: 'IT & Management student at UEH (GPA: 8.65/10) who has led two full-cycle BA projects end-to-end - from requirements elicitation and UML/ERD modeling to UAT-ready specifications - producing 45+ system diagrams and a 9-story Agile backlog with 100% Definition-of-Done compliance. Strongest at pairing structured documentation with data analysis (SQL, Power BI) to validate decisions rather than just diagram them. Seeking a BA Intern role where I can turn ambiguous business problems into clear, testable specifications for a real product team.',
-            cvFile: 'HuynhKimNguyen_BusinessAnalyst.pdf',
+            cvFile: 'https://drive.google.com/file/d/1zVEUKuMgkjhZhI-c326N777BxK00kYk2/view?usp=drive_link',
             cvLabel: 'Download Business Analyst CV',
             gpa: '8.65 / 10',
             focus: ['Requirements Elicitation', 'UML & ERD Modeling', 'Agile/Scrum Framework'],
@@ -146,7 +146,7 @@ document.addEventListener('DOMContentLoaded', () => {
         'da': {
             title: 'Data Analyst Intern',
             profile: 'Data Analyst Intern candidate with a strong IT background from UEH, specializing in data modeling, business intelligence (BI), and process mining. Hands-on experience building Star-Schema data models, automated ETL pipelines, and interactive Power BI/Tableau dashboards that processed $12M+ in sales data and cut manual reporting effort by 80%. Proficient in SQL, Python, DAX, and Process Mining (Celonis), with a proven ability to turn complex datasets into data-backed recommendations. Seeking a Data Analyst Intern role to apply my analytics and BI expertise to real business problems while continuing to grow in a data-driven team.',
-            cvFile: 'HuynhKimNguyen_DataAnalyst.pdf',
+            cvFile: 'https://drive.google.com/file/d/1Umxyawf5TsTedoanScWVOv_u8ysI53HO/view?usp=drive_link',
             cvLabel: 'Download Data Analyst CV',
             gpa: '8.65 / 10',
             focus: ['Data Modeling & Star Schema', 'BI Dashboard Design', 'Process Mining & ETL'],
