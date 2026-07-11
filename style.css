@@ -1978,3 +1978,183 @@ a {
         gap: 8px;
     }
 }
+
+/* ==========================================
+   GLOBAL BOTTOM FLOATING DOCK (ONE SWITCHER)
+   ========================================== */
+.global-role-dock-container {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 1000;
+    display: flex;
+    justify-content: center;
+    width: auto;
+    animation: dockSlideUp 0.8s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+@keyframes dockSlideUp {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 40px);
+    }
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+.global-role-dock {
+    display: flex;
+    gap: 8px;
+    padding: 6px;
+    border-radius: 20px;
+    background: rgba(14, 19, 34, 0.65);
+    backdrop-filter: blur(20px) saturate(180%);
+    -webkit-backdrop-filter: blur(20px) saturate(180%);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.4);
+}
+
+.global-role-dock .role-btn {
+    background: transparent;
+    border: 1px solid transparent;
+    padding: 10px 20px;
+    border-radius: 14px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+.global-role-dock .role-btn i {
+    font-size: 0.9rem;
+    transition: transform var(--transition-fast);
+}
+
+.global-role-dock .role-btn:hover {
+    color: var(--text-primary);
+    background: rgba(255, 255, 255, 0.03);
+}
+
+.global-role-dock .role-btn:hover i {
+    transform: scale(1.1);
+}
+
+/* Dynamic colors for active states */
+.global-role-dock .role-btn[data-role="swe"].active {
+    background: linear-gradient(135deg, rgba(0, 242, 254, 0.1) 0%, rgba(189, 0, 255, 0.05) 100%);
+    border-color: rgba(0, 242, 254, 0.25);
+    color: var(--accent-cyan);
+    box-shadow: 0 0 16px rgba(0, 242, 254, 0.15);
+}
+
+.global-role-dock .role-btn[data-role="ba"].active {
+    background: linear-gradient(135deg, rgba(249, 115, 22, 0.1) 0%, rgba(189, 0, 255, 0.05) 100%);
+    border-color: rgba(249, 115, 22, 0.25);
+    color: var(--accent-orange);
+    box-shadow: 0 0 16px rgba(249, 115, 22, 0.15);
+}
+
+.global-role-dock .role-btn[data-role="da"].active {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(189, 0, 255, 0.05) 100%);
+    border-color: rgba(16, 185, 129, 0.25);
+    color: var(--accent-emerald);
+    box-shadow: 0 0 16px rgba(16, 185, 129, 0.15);
+}
+
+/* Animations for Role Toggling */
+.fade-out-transition {
+    opacity: 0 !important;
+    transform: translateY(8px);
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.fade-in-transition {
+    opacity: 1 !important;
+    transform: translateY(0);
+    transition: opacity 0.4s cubic-bezier(0.25, 1, 0.5, 1), transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Dynamic Relevant Coursework in Education */
+.relevant-coursework-card {
+    margin-top: 20px;
+    padding: 20px;
+    border-left: 3px solid var(--accent-orange);
+    transition: var(--transition-smooth);
+}
+
+.relevant-coursework-card h4 {
+    font-size: 0.9rem;
+    color: var(--accent-orange);
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+#coursework-list {
+    font-size: 0.8rem;
+    color: var(--text-secondary);
+    line-height: 1.5;
+}
+
+/* Publication Styling card */
+.publication-card {
+    border-left: 3px solid var(--accent-purple) !important;
+}
+
+.publication-card:hover {
+    border-color: var(--accent-purple) !important;
+    box-shadow: 0 8px 20px rgba(189, 0, 255, 0.08) !important;
+}
+
+.publication-card .achieve-meta {
+    color: var(--accent-purple) !important;
+}
+
+/* ==========================================
+   RESPONSIVE DESIGN FOR DOCK
+   ========================================== */
+@media (max-width: 768px) {
+    .global-role-dock-container {
+        bottom: 16px;
+        width: calc(100% - 32px);
+        max-width: 320px;
+    }
+    
+    .global-role-dock {
+        width: 100%;
+        justify-content: space-around;
+        padding: 4px;
+        border-radius: 16px;
+        gap: 4px;
+    }
+    
+    .global-role-dock .role-btn {
+        flex: 1;
+        justify-content: center;
+        padding: 8px 0;
+        border-radius: 12px;
+        font-size: 0.75rem;
+        gap: 4px;
+    }
+    
+    .global-role-dock .role-btn span {
+        display: none; /* Hide full text on small mobile screens */
+    }
+    
+    /* Show initials on small mobile screens */
+    .global-role-dock .role-btn::after {
+        content: attr(data-role);
+        text-transform: uppercase;
+        font-weight: 800;
+        font-size: 0.72rem;
+    }
+}
+
